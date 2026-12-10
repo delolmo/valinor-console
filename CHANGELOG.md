@@ -11,6 +11,7 @@ All notable changes to this project are documented in this file. The format foll
 ### Changed
 
 - Require `symfony/console` 8.1 or later.
+- CI also runs on PHP 8.6.
 
 ### Fixed
 

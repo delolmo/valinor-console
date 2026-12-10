@@ -2,7 +2,7 @@
 
 ## Environment and tools
 
-- PHP 8.4.28+ or 8.5.13+ on `PATH`, the 2026-11-19 security releases (CI runs both), Composer v2, Git, `gh` for issues and PRs.
+- PHP 8.4.28+, 8.5.13+ or 8.6 on `PATH`, the 2026-11-19 security releases or later (CI runs all three), Composer v2, Git, `gh` for issues and PRs.
 - Prefer the dedicated tools: Glob, Grep, Read, Edit, Write over `find`, `grep`, `cat`, `sed`, `echo`.
 - One command per Bash call: no `|`, `&&` or `;`, except piping a composer script or `bin/` pipeline to `grep`, `head`, `tail` or `wc -l`.
 - No self-credit in commits, PRs or any artifact; `bin/hook-block-self-credit` rejects it. In assessments and reviews, no praise: lead with gaps, blockers and next steps.
