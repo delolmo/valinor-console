@@ -9,7 +9,7 @@ Use the `InputInterface` of [symfony/console](https://github.com/symfony/console
 
 * PHP ~8.4.28 || ^8.5.13
 * cuyz/valinor ^2.6
-* symfony/console ^8.0
+* symfony/console ^8.1
 
 ## Installation
 
