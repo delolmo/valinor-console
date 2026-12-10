@@ -4,9 +4,14 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- Require PHP 8.4.28 or later on 8.4 and 8.5.13 or later on 8.5, the 2026-11-19 security releases.
+
 ### Changed
 
 - Require `symfony/console` 8.1 or later.
+- CI also runs on PHP 8.6.
 
 ### Fixed
 
