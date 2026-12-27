@@ -7,7 +7,7 @@ Use the `InputInterface` of [symfony/console](https://github.com/symfony/console
 
 ## Requirements
 
-* PHP ~8.4.28 || ^8.5.13
+* PHP ~8.4.29 || ~8.5.14 || ^8.6.1
 * cuyz/valinor ^2.8.1
 * symfony/console ^8.1
 
