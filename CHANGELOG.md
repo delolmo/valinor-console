@@ -4,6 +4,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [2.8.0] - 2026-12-27
+
 ### Security
 
 - Require PHP 8.4.29 or later on 8.4, 8.5.14 or later on 8.5 and 8.6.1 or later on 8.6, the 2026-12-17 security releases.
@@ -56,7 +58,8 @@ All notable changes to this project are documented in this file. The format foll
 
 - Last release before this changelog.
 
-[Unreleased]: https://github.com/delolmo/valinor-console/compare/2.7.0...HEAD
+[Unreleased]: https://github.com/delolmo/valinor-console/compare/2.8.0...HEAD
+[2.8.0]: https://github.com/delolmo/valinor-console/compare/2.7.0...2.8.0
 [2.7.0]: https://github.com/delolmo/valinor-console/compare/2.6.2...2.7.0
 [2.6.2]: https://github.com/delolmo/valinor-console/compare/2.6.1...2.6.2
 [2.6.1]: https://github.com/delolmo/valinor-console/compare/2.3...2.6.1
