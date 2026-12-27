@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+### Security
+
+- Require `cuyz/valinor` 2.8.1 or later, the release fixing GHSA-q5qq-3rwr-cmp5 (key collision check bypassed depending on key order).
+
 ## [2.7.0] - 2026-12-10
 
 ### Security
